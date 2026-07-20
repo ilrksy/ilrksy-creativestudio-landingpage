@@ -1,0 +1,6 @@
+{
+  "name": "Ilrksy Creative Studio",
+  "description": "A dark, moody, and cinematic landing page for Ilrksy Creative Studio, featuring Hero, About, and Feature showcases with smooth animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
