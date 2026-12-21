@@ -7,7 +7,24 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Instrument+Serif:ital,wght@1,400&display=swap" rel="stylesheet" />
-  </head>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg">
+  <meta name="theme-color" content="#181916">
+  <meta name="description" content="A dark portfolio study built around how text enters the viewport. The opening words rise into place before the page settles into a grid of studio capabilities.">
+  <style>
+    /* Keyboard, touch and reading contrast */
+    :focus-visible {outline:3px solid #e1e0cc;outline-offset:3px;box-shadow:0 0 0 4px #181916}
+    ::selection {background:#181916;color:#e1e0cc}
+    :where(button:not(:disabled),select,summary) {cursor:pointer}
+    :where(a,button,input,textarea,select) {scroll-margin-block:5rem}
+    @media (max-width:640px) {input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select {font-size: max(16px,1em)}}
+    @media (prefers-reduced-motion:reduce) {
+      html {scroll-behavior:auto!important}
+      :where(button,a,input,nav,details), :where(button,a,nav) * {transition-duration:0s!important}
+      .animate-pulse,.animate-bounce,.animate-fade-rise,.animate-fade-rise-delay,.animate-fade-rise-delay-2 {animation:none!important}
+    }
+    #hero {min-height:580px;height:100svh} #hero nav a{display:inline-flex;align-items:center;min-height:36px;white-space:nowrap} @media(max-width:550px){#hero header{max-width:100%}#hero nav{padding:3px 10px}#hero nav ul{gap:clamp(6px,2.4vw,12px)}#hero nav a{font-size:clamp(9px,2.65vw,12px)}}
+  </style>
+</head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
