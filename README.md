@@ -17,6 +17,23 @@ A dark portfolio study built around how text enters the viewport. The opening wo
 
 </div>
 
+<!-- tour -->
+## Preview
+
+[![ILRKSY Creative Studio](./tour.png)](./sample.mp4)
+
+[Watch the sample video](./sample.mp4) · [Open the full preview](./tour.png)
+
+Local preview with external requests blocked. Remote media and account data may be absent.
+
+### How to use this project
+
+1. Open the studio page and allow the opening typography to settle.
+2. Scroll into the longer text sequence and follow the letter transitions.
+3. Compare the same passage at phone width and return to the top.
+
+<!-- /tour -->
+
 ---
 
 ## Quick start
